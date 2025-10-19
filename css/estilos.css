@@ -1,0 +1,63 @@
+<style>
+.jumbotron {
+background-color: #5E74A1;
+color: #ffffff;
+padding: 100px 25px;
+font-family: sans-serif;
+text-align: center;
+}
+.container-fluid {
+padding: 40px 50px;
+}
+.bg-gray {
+background-color: #DCDCDC;
+}
+/* Estilo para el borde del panel */
+.panel {
+border: 1px solid #EDC45B;
+}
+/* Efecto hover en los paneles */
+.panel:hover {
+box-shadow: 3px 7px 30px #008000;
+}
+/* Estilos para sección equipo */
+.equipo .panel-heading {
+color: #fff;
+background-color: #F7780F;
+padding: 25px;
+border-bottom: 1px solid;
+border-top-left-radius: 5px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+.panel-footer {
+background-color: #EDC45B;
+}
+.panel-footer h4 {
+color: #0C32F5;
+font-size: 15px;
+}
+</style>
+}
+@media screen and(min-width:320px) {
+	img {
+		 max-width:100%;
+    {
+}
+@media screen and (min-width:768px) {
+	img {
+		 max-width:150px;
+	}
+}
+@media screen and (min-width:980px) {
+	img {
+		max-width:225px;
+	}
+}
+@media screen and (min-width:1200px) {
+	img {
+		max-width:300px;
+	}
+}
+    </style>
